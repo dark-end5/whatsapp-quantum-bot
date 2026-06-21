@@ -1,0 +1,20 @@
+{
+  "name": "quantum-wa-bot",
+  "version": "1.0.0",
+  "description": "Modular Multi-Device WhatsApp Bot with Spy, AI, and Automation Frameworks",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "pm2-start": "pm2 start index.js --name \"quantum-bot\"",
+    "pm2-logs": "pm2 logs quantum-bot",
+    "pm2-stop": "pm2 stop quantum-bot"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "pino": "^9.0.0",
+    "dotenv": "^16.4.5",
+    "pm2": "^5.3.1"
+  },
+  "author": "Dark-End5",
+  "license": "ISC"
+}
